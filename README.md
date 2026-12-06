@@ -1,24 +1,26 @@
-# BOSHTAG — Innovation & Technology
+# BOSHTAG Portfolio Website
 
-A premium, responsive BOSHTAG portfolio website built with Next.js 14, React, TypeScript and Tailwind CSS.
+Premium responsive BOSHTAG portfolio built with Next.js 14, React and TypeScript.
 
 ## Run locally
-```bash
-npm install
-npm run dev
-```
-Open http://localhost:3000.
 
-## Production build
-```bash
-npm run build
-```
+1. Install Node.js 20 or later.
+2. In this folder run `npm install`.
+3. Run `npm run dev` and open `http://localhost:3000`.
+4. Run `npm run build` before deploying.
 
-## Deploy to Netlify
-1. Push this project to a GitHub repository.
-2. In Netlify, choose **Add new site → Import an existing project**.
-3. Select the GitHub repository.
-4. Netlify reads `netlify.toml` and uses the Next.js runtime.
+## Included
+- Responsive navigation and four-slide auto-advancing hero carousel (arrows, pagination, keyboard and touch swipe)
+- Seven portfolio projects and individual case-study routes
+- Working category filters and project demo links for both FlutterFlow food-app prototypes
+- Services, capabilities, process, innovation and creative-studio sections
+- Contact form connected to the Formspree endpoint currently configured in `src/lib/site.ts`
+- Reduced-motion support and responsive layouts
 
-## Contact form
-The contact form is configured for Formspree. Confirm the endpoint in `src/lib/site.ts` before publishing.
+## Before publishing
+- Verify the Formspree endpoint in your own Formspree dashboard and submit a real test inquiry.
+- Add genuine project screenshots and video files where available. The creative-studio block is deliberately labelled as a placeholder until media is supplied.
+- Verify every external demo link and run `npm run build`.
+- Do not add private API keys to client-side code.
+
+Project descriptions distinguish prototypes and concepts from deployed products. Replace the status labels only when the implementation status changes.
