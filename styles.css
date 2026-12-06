@@ -17,3 +17,30 @@
 .screenshot-visual .visual-label{z-index:2}
 .shopora-shot img{object-fit:cover;object-position:center}
 .food-shot img{object-fit:contain}
+
+/* BOSHTAG DEV branded hero banner */
+.hero.hero-banner{height:auto;min-height:0;max-height:none;padding:0;display:block;background:#050505;line-height:0}
+.hero-banner-image{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero-hotspot{position:absolute;top:71.5%;height:9%;z-index:4;display:block;border-radius:40px}
+.explore-hotspot{left:6.5%;width:17%}
+.showreel-hotspot{left:24.5%;width:16%}
+.hero-hotspot:focus-visible{outline:3px solid #ff7900;outline-offset:3px}
+.placeholder-project-image{display:block;width:100%;height:100%;object-fit:cover}
+.food-two{background:#080808}
+.video-feature{overflow:hidden}
+.video-play{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #ffffff88;background:#ff7900;color:#080808;border-radius:40px;padding:14px 24px;font:700 13px Arial,sans-serif;cursor:pointer;box-shadow:0 8px 30px #0009}
+.video-feature.is-playing .video-play{opacity:0;pointer-events:none}
+.video-feature:hover .video-play,.video-feature:focus-within .video-play{opacity:1}
+.video-choice{min-height:84px}
+@media(max-width:700px){.hero-banner-image{aspect-ratio:4/5;object-fit:cover;object-position:center}.hero-hotspot{top:72%;height:8%}.explore-hotspot{left:5%;width:35%}.showreel-hotspot{left:42%;width:34%}.video-list{grid-template-columns:1fr}.video-feature-label{left:12px;top:12px}.video-feature-label b{font-size:14px}}
+
+.hero-banner:after{display:none}
+
+.brand-slider{padding-top:54px;padding-bottom:60px;background:linear-gradient(110deg,#15100b,#0b0b0c 60%);border-bottom:1px solid #ffffff14}
+.brand-slide-copy{max-width:820px;padding:38px 0 24px}
+.brand-slide-copy h2{font-size:clamp(34px,5vw,62px);margin:15px 0}
+.brand-slide-copy p{max-width:600px;color:#c1bbb4;font-size:16px}
+.brand-slide-controls{display:flex;align-items:center;gap:16px;max-width:340px}
+.brand-slide-controls button{width:38px;height:38px;border:1px solid #ffffff4a;background:transparent;color:white;cursor:pointer}
+.brand-slide-track{height:2px;background:#ffffff2b;flex:1}
+.brand-slide-track span{display:block;height:100%;width:25%;background:#ff7900;transition:width .25s}

@@ -57,3 +57,15 @@ Lora is loaded from Google Fonts when online; Georgia is the local fallback for 
 - The SHOPORA project card and its detail-panel action both lead to the supplied prototype.
 - Food Application 01 and SHOPORA use the actual screenshots supplied by BOSHTAG.
 - Other project cards remain labelled concept previews/placeholders until their original captures and live URLs are supplied.
+
+
+## Latest BOSHTAG DEV update
+- The supplied BOSHTAG DEV orange/black/white banner is used as the homepage hero image.
+- The hero banner's Explore My Work and Watch Showreel areas are clickable links.
+- Food Application 02 uses the BOSHTAG FOOD visual placeholder until its original app screenshots are supplied.
+- The existing FINORA, AUTOX, BOSHTAG Security Command and Faith Generation cards retain designed visual previews/placeholders.
+- Video selection now updates the nested MP4 source, reloads the player, and attempts playback from the user click; a visible Play Video control is also provided.
+- SHOPORA opens the supplied Figma prototype.
+- All local media assets are stored in the assets folder; keep that folder beside index.html when deploying.
+
+Before publishing, test each video and the contact form on the target browser. The contact form's Formspree endpoint is carried over from the supplied package and delivery to the receiving inbox has not been independently verified.
