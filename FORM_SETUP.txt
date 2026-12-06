@@ -1,0 +1,12 @@
+BOSHTAG FORM CONFIGURATION
+
+Current configured endpoint:
+https://formspree.io/f/xyejgnnz
+
+Receiving contact displayed on the website:
+boshdag@gmail.com
+08146741252
+
+To verify: host the site or open it on a browser with internet, submit a real test enquiry, then check the Formspree submissions dashboard and receiving inbox/spam folder. Do not treat a browser success message alone as proof of inbox delivery.
+
+If the endpoint above is not the exact endpoint shown in your Formspree dashboard, replace the form action URL in index.html with your dashboard endpoint.
